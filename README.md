@@ -1,2 +1,19 @@
 # qml
 Quantum machine learning
+
+고전 머신러닝·최적화와 양자 방법의 차이를 작은 수치 실험으로 비교합니다.
+
+## 노트북
+
+| 노트북 | 내용 |
+|---|---|
+| [01_maxcut.ipynb](notebooks/01_maxcut.ipynb) | Max-Cut: 평균장 경사하강, Goemans–Williamson, 담금질 기법과 QAOA 비교. 기울기 비용, 측정 잡음, 배런 플래토 포함 |
+
+## 실행
+
+```bash
+pip install -r requirements.txt
+jupyter lab notebooks/01_maxcut.ipynb
+```
+
+양자 회로는 NumPy로 직접 시뮬레이션하므로 양자 하드웨어나 별도 양자 라이브러리가 필요 없습니다.
